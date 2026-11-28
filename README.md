@@ -3,13 +3,12 @@
 FoodHub is an online food ordering system developed using JSP, Java and MySQL. It allows customers to browse restaurants, search food items and place orders.
 
 # Project Members
-- Project Member 1: [Name]
-- Project Member 2: [Name]
-- Project Member 3: [Name]
-- Project Member 4: [Name]
+- Project Member 1: Shailesh Kumar
+- Project Member 2: Manas Singh 
+- Project Member 3: Vikash Sharma
 
 # Project Supervisor
-[Supervisor Name]
+Saksham Singh
 
 ## Features
 - Customer Registration and Login
@@ -47,6 +46,3 @@ FoodHub is an online food ordering system developed using JSP, Java and MySQL. I
 - Open `http://localhost:8080/FoodHub/`.
 - Register or log in as a customer to order food.
 - Log in as admin to manage restaurants and food items.
-
-## License
-Distributed under the MIT License. See `LICENSE` for more information.
